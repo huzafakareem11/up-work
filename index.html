@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreelanceHub - Upwork Clone</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f7f7f7;
+}
+
+header{
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+box-shadow:0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#14a800;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.auth-btn button{
+padding:8px 16px;
+border-radius:20px;
+border:none;
+cursor:pointer;
+margin-left:10px;
+}
+
+.login{
+background:transparent;
+border:1px solid #14a800;
+color:#14a800;
+}
+
+.signup{
+background:#14a800;
+color:white;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 60px;
+background:white;
+}
+
+.hero-text h1{
+font-size:42px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+color:#555;
+margin-bottom:30px;
+}
+
+.hero-text button{
+padding:12px 25px;
+background:#14a800;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+}
+
+.hero img{
+width:400px;
+}
+
+.section{
+padding:60px;
+}
+
+.section h2{
+margin-bottom:30px;
+font-size:28px;
+}
+
+.jobs{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.job-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.job-card h3{
+margin-bottom:10px;
+}
+
+.job-card p{
+color:#666;
+margin-bottom:10px;
+}
+
+.job-card span{
+color:#14a800;
+font-weight:600;
+}
+
+.freelancers{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.freelancer-card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.freelancer-card img{
+width:80px;
+height:80px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+.freelancer-card h4{
+margin-bottom:5px;
+}
+
+.freelancer-card p{
+color:#14a800;
+font-weight:600;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">FreelanceHub</div>
+<nav>
+<a href="#">Find Work</a>
+<a href="#">Find Talent</a>
+<a href="#">Why Us</a>
+<a href="#">Enterprise</a>
+</nav>
+<div class="auth-btn">
+<button class="login">Log In</button>
+<button class="signup">Sign Up</button>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Find the perfect freelance services</h1>
+<p>Connect with talented freelancers worldwide and get your projects done.</p>
+<button>Get Started</button>
+</div>
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="freelance">
+</section>
+
+<section class="section">
+<h2>Latest Jobs</h2>
+<div class="jobs">
+<div class="job-card">
+<h3>Website Development</h3>
+<p>Need a responsive business website built with modern design.</p>
+<span>$500 - $1000</span>
+</div>
+
+<div class="job-card">
+<h3>Logo Design</h3>
+<p>Looking for creative logo designer for startup brand.</p>
+<span>$100 - $300</span>
+</div>
+
+<div class="job-card">
+<h3>Mobile App UI</h3>
+<p>Design UI/UX for Android fitness application.</p>
+<span>$800 - $1500</span>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Top Freelancers</h2>
+<div class="freelancers">
+<div class="freelancer-card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h4>Ali Khan</h4>
+<p>Full Stack Developer</p>
+</div>
+
+<div class="freelancer-card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h4>Sara Ahmed</h4>
+<p>Graphic Designer</p>
+</div>
+
+<div class="freelancer-card">
+<img src="https://randomuser.me/api/portraits/men/75.jpg">
+<h4>Usman Tariq</h4>
+<p>UI/UX Expert</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 FreelanceHub - Demo Marketplace Clone
+</footer>
+
+</body>
+</html>
